@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#101827"><title>NOMER GAME</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="app">
+  <header><div class="brand">🚘 NOMER <span>GAME</span></div><div class="online">● ONLINE</div></header>
+  <section class="stats">
+    <div class="stat"><small>УРОВЕНЬ</small><strong id="level">1</strong><div class="progress"><i id="xpbar"></i></div><small id="xp">0 / 100 XP</small></div>
+    <div class="stat"><small>БАЛАНС</small><strong class="gold" id="coins">100 🪙</strong><small>Твои монеты</small></div>
+  </section>
+  <main>
+    <section class="hero">
+      <div class="eyebrow">ТВОЯ КОЛЛЕКЦИЯ</div>
+      <h2>Собирай редкие номера</h2>
+      <p>Получай номера, повышай уровень и обменивайся с игроками.</p>
+      <div class="plate-wrap"><div class="plate"><b id="lastplate">А000АА 77</b><small id="lastrarity">ПЕРВЫЙ НОМЕР ЖДЁТ ТЕБЯ</small></div></div>
+      <button class="primary" id="roll">🎲 ПОЛУЧИТЬ НОМЕР</button>
+    </section>
+    <nav>
+      <button class="nav active" data-tab="garage">🚘<span>Гараж</span></button>
+      <button class="nav" data-tab="market">🏪<span>Рынок</span></button>
+      <button class="nav" data-tab="daily">🎁<span>Награда</span></button>
+      <button class="nav" data-tab="top">🏆<span>Топ</span></button>
+    </nav>
+    <section id="content" class="content"></section>
+  </main>
+  <footer>Честная игра · одинаковые правила для всех</footer>
+</div>
+<div id="toast" class="toast"></div>
+<script src="/static/app.js"></script>
+</body></html>
